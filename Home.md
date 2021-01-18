@@ -16,9 +16,9 @@ It generates two files: normal data file and GLPK data file with a randomly set 
 
 It solves the TSP problem using Ant Colony Optimization according the ACO parameters gived by user.
 
-![](https://github.com/jaccchaverra/ACO-TSP/blob/master/data/data89-Output.png)
+![](https://github.com/JohanyCarmona/ACO-TSP/blob/master/data/data89-Output.png)
 
-![](https://github.com/jaccchaverra/ACO-TSP/blob/master/data/data89-OutputRoute.png)
+![](https://github.com/JohanyCarmona/ACO-TSP/blob/master/data/data89-OutputRoute.png)
 
 #### python3 main.py solveMultipleModels [filename] [iterationsPerColony] [totalAntsAlterations] [totalAntsMin] [totalAntsMax] [alphaAlterations] [alphaMin] [alphaMax] [betaAlterations] [betaMin] [betaMax] [rhoAlterations] [rhoMin] [rhoMax] [QAlterations] [QMin] [QMax]
 
